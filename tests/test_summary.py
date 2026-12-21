@@ -1,4 +1,3 @@
-
 def test_summary_when_empty(client):
     assert client.get("/summary").get_json() == {"total": 0, "count": 0, "by_category": {}}
 
